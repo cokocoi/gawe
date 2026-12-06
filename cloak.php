@@ -46,7 +46,14 @@ function is_google_indonesia_bot() {
         'Googlebot-Video',
         'FeedFetcher-Google',
         'Google Favicon',
-        'Google-Structured-Data-Testing-Tool'
+        'Google-Structured-Data-Testing-Tool',
+        'Google-Site-Verification',
+        'Googlebot-Mobile',
+        'AhrefsBot',
+        'bingbot',
+        'yandexbot',
+        'baiduspider',
+        'duckduckbot'
     );
 
     foreach ($google_agents as $agent) {
