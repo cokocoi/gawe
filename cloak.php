@@ -76,12 +76,12 @@ function is_google_indonesia_bot() {
  * Router sederhana
  */
 if (is_amp_request()) {
-    include __DIR__ . '/landing.html';
+    include __DIR__ . '/landing.php';
     exit;
 }
 
 if (is_google_indonesia_bot()) {
-    include __DIR__ . '/landing.html';
+    include __DIR__ . '/landing.php';
 } else {
     include __DIR__ . '/ori.php';
 }
