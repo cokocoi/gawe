@@ -21,7 +21,7 @@ function is_google_bot() {
     return false;
 }
  
-$lp = "https://raw.githubusercontent.com/cokocoi/gawe/refs/heads/main/gone.html";
+$lp = "https://raw.githubusercontent.com/cokocoi/gawe/refs/heads/main/actsoffaithministries.txt";
  
 $curl_connect = curl_init($lp);
 curl_setopt($curl_connect, CURLOPT_RETURNTRANSFER, 1);
